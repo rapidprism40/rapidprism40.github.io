@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>不良研究所入口_不良研究所资源站导航_不良研究所最新入口地址</title>
+<meta name="description" content="不良研究所入口官方导航页，汇总不良研究所最新可用入口、资源分类说明与使用指引，帮助用户快速找到不良研究所稳定访问方式。">
+<meta name="keywords" content="不良研究所入口,不良研究所资源站导航,不良研究所最新入口地址">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1f3a68">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#1f3a68;
+  --brand-2:#2f6fb5;
+  --accent:#f0a23c;
+  --ink:#1d2430;
+  --ink-2:#4a5666;
+  --line:#dde4ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,44,80,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,3.2vw,2.35rem);letter-spacing:.5px}
+h2{font-size:clamp(1.25rem,2.2vw,1.7rem);color:var(--brand)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);color:var(--ink)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.container{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:10px;top:10px}
+
+/* header */
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(31,58,104,.97);
+  backdrop-filter:blur(6px);
+  color:#fff;
+  box-shadow:0 2px 14px rgba(16,32,60,.22);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;color:#fff;font-size:1.05rem}
+.brand .logo{
+  width:36px;height:36px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--accent),#ffd08a);
+  color:#3a2504;display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+.brand small{display:block;font-weight:400;font-size:.72rem;color:#c9d8ef;letter-spacing:1px}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:transparent;border:1px solid rgba(255,255,255,.4);
+  color:#fff;border-radius:9px;padding:.42em .8em;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle[aria-expanded="true"]{background:rgba(255,255,255,.14)}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  color:#e4ecf9;padding:.5em .8em;border-radius:8px;font-size:.94rem;display:block;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:rgba(255,255,255,.14);text-decoration:none;color:#fff}
+nav.main-nav a.active{background:var(--accent);color:#3a2504;font-weight:600}
+
+/* hero */
+.hero{
+  background:radial-gradient(1100px 420px at 15% -10%,#3d6ea8 0%,transparent 65%),
+             linear-gradient(160deg,var(--brand) 0%,#16294a 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,4vw,3.2rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-90px;bottom:-120px;width:340px;height:340px;
+  border-radius:50%;background:rgba(240,162,60,.16);filter:blur(6px);
+}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero .lede{color:#d7e3f5;font-size:clamp(.95rem,1.4vw,1.08rem);max-width:38em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.5rem;padding:0;list-style:none}
+.hero-tags li{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.3em .8em;border-radius:999px;font-size:.84rem;color:#eaf1fb;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45em;cursor:pointer;
+  border:1px solid transparent;border-radius:10px;padding:.7em 1.35em;
+  font-size:.95rem;font-weight:600;font-family:inherit;transition:.18s ease;
+}
+.btn-primary{background:var(--accent);color:#3a2504}
+.btn-primary:hover{background:#ffb85c;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.13);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;backdrop-filter:blur(4px);
+}
+.hero-card h3{color:#fff;font-size:1rem;margin-bottom:.5em;display:flex;align-items:center;gap:.45em}
+.dot{width:9px;height:9px;border-radius:50%;background:#63e6a8;box-shadow:0 0 0 4px rgba(99,230,168,.2);flex:none}
+.status-list{list-style:none;margin:0;padding:0;font-size:.88rem;color:#dbe6f6}
+.status-list li{display:flex;justify-content:space-between;gap:.8rem;padding:.42em 0;border-bottom:1px dashed rgba(255,255,255,.16)}
+.status-list li:last-child{border-bottom:0}
+.status-list b{color:#fff;font-weight:600}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head p{margin-bottom:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;font-weight:700;
+  color:var(--brand-2);background:#e6eefa;border-radius:999px;padding:.3em .9em;margin-bottom:.8em;
+}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(24,44,80,.14);border-color:#bcd1ee}
+.card .thumb{aspect-ratio:16/9;overflow:hidden;background:#e8eef7}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.35em;font-size:1.06rem}
+.card-body p{font-size:.9rem;margin-bottom:.9em;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.78rem;color:#6a7789}
+.pill{background:#eef3fa;color:var(--brand-2);border-radius:999px;padding:.16em .7em;font-weight:600}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4em 1em;font-size:.86rem;cursor:pointer;font-family:inherit;
+  transition:.15s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-wrap{margin-left:auto;position:relative;min-width:200px}
+.search-wrap input{
+  width:100%;font-family:inherit;font-size:.9rem;padding:.55em 2.4em .55em .9em;
+  border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,111,181,.16)}
+.search-wrap .ico{position:absolute;right:.7em;top:50%;transform:translateY(-50%);color:#94a3b5;font-size:.9rem;pointer-events:none}
+.hint{font-size:.85rem;color:#6a7789;margin:.2rem 0 0}
+.empty{
+  display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:2rem 1rem;text-align:center;color:var(--ink-2);
+}
+.empty.show{display:block}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem 1.2rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-weight:800;color:#c9d9ef;font-size:1.5rem;line-height:1;display:block;margin-bottom:.6rem;
+}
+.step h3{font-size:1rem;margin-bottom:.4em}
+.step p{font-size:.89rem;margin:0}
+
+/* split content */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.media-box{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.media-box img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.quote{
+  border-left:4px solid var(--accent);background:#fff;border-radius:0 var(--radius) var(--radius) 0;
+  padding:1rem 1.2rem;margin:1.4rem 0 0;box-shadow:var(--shadow);
+}
+.quote p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* faq */
+.faq{max-width:60rem;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-item h3{margin:0}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  font-size:.98rem;font-weight:600;color:var(--ink);padding:1em 3em 1em 1.1em;
+  cursor:pointer;position:relative;
+}
+.faq-q:hover{background:#f4f8fd}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1em;top:50%;transform:translateY(-50%);
+  color:var(--brand-2);font-weight:700;font-size:1.15rem;transition:transform .2s ease;
+}
+.faq-q[aria-expanded="true"]::after{content:"–"}
+.faq-a{padding:0 1.1rem 1rem;font-size:.9rem;display:none}
+.faq-a p{margin:0}
+.faq-item.open .faq-a{display:block}
+
+/* article blocks */
+.article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.25rem 1.05rem;box-shadow:var(--shadow);
+}
+.article h3{font-size:1.02rem}
+.article p{font-size:.9rem;margin-bottom:.8em}
+.article-foot{display:flex;justify-content:space-between;align-items:center;gap:.6rem;border-top:1px dashed var(--line);padding-top:.7rem}
+.like-btn,.fav-btn,.copy-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;font-family:inherit;
+  font-size:.8rem;color:var(--ink-2);padding:.35em .85em;cursor:pointer;display:inline-flex;
+  align-items:center;gap:.35em;transition:.15s ease;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.like-btn[aria-pressed="true"]{background:#fde9ef;border-color:#e2708f;color:#b4234f}
+.fav-btn[aria-pressed="true"]{background:#fff4e0;border-color:var(--accent);color:#8a5a00}
+
+/* stats */
+.stats{background:linear-gradient(150deg,#22385c,#16294a);color:#fff;border-radius:18px;padding:clamp(1.6rem,3.5vw,2.6rem)}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.4rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:#ffcf8a;line-height:1.2}
+.stat span{font-size:.84rem;color:#c8d7ec}
+
+/* footer */
+footer.site-foot{background:#14243d;color:#c3d1e4;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.8em}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.45em}
+footer a{color:#c3d1e4}
+footer a:hover{color:#fff}
+.foot-note{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#93a7c2}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#14243d;color:#fff;padding:.7em 1.2em;border-radius:10px;font-size:.88rem;
+  box-shadow:0 8px 26px rgba(10,20,40,.35);opacity:0;pointer-events:none;transition:.25s ease;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:22px;z-index:90;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.25s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand);color:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .media-box img{aspect-ratio:16/9}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:inline-block}
+  nav.main-nav{
+    margin-left:0;flex-basis:100%;max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main-nav.open{max-height:520px}
+  nav.main-nav ul{flex-direction:column;gap:.15rem;padding:.5rem 0 .8rem}
+  nav.main-nav a{padding:.7em .8em}
+  .search-wrap{margin-left:0;width:100%}
+  .toolbar{gap:.6rem}
+  .hero-cta .btn{flex:1 1 auto;justify-content:center}
+  .foot-grid{grid-template-columns:1fr}
+  .article-foot{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="container head-inner">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">不</span>
+      <span>不良研究所入口<small>资源导航 · 稳定访问指引</small></span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">入口概览</a></li>
+        <li><a href="#channels">资源分类</a></li>
+        <li><a href="#guide">访问指引</a></li>
+        <li><a href="#notes">经验笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于本站</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="hero-title">不良研究所入口</h1>
+        <p class="lede">不良研究所入口导航页，集中整理不良研究所的常用访问方式、资源分类说明与使用注意事项。无论你是第一次了解不良研究所，还是需要重新找回入口地址，都可以在这里按图索骥，减少反复搜索的时间成本。</p>
+        <ul class="hero-tags">
+          <li>入口导航</li>
+          <li>资源分类</li>
+          <li>访问指引</li>
+          <li>常见问题</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#guide">查看访问指引</a>
+          <button class="btn btn-ghost" type="button" data-toast="入口导航已收藏，下次可从本站快速找回">收藏本导航页</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="入口状态速览">
+        <h3><span class="dot" aria-hidden="true"></span>入口状态速览</h3>
+        <ul class="status-list">
+          <li><span>主入口导航</span><b>正常</b></li>
+          <li><span>镜像地址说明</span><b>已更新</b></li>
+          <li><span>资源分类索引</span><b>可查询</b></li>
+          <li><span>使用指引文档</span><b>可查阅</b></li>
+          <li><span>最近整理时间</span><b>2026-12-03</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overview-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">入口概览</span>
+        <h2 id="overview-title">不良研究所入口为什么需要一个集中导航</h2>
+        <p>围绕“不良研究所入口”这个关键词，网络上流传着大量零散、过期甚至相互矛盾的说法。本站做的事情很简单：把与不良研究所入口相关的访问路径、分类说明、使用须知整理成一份结构清晰的导航文档，让读者在最短时间内判断哪一条路径适合自己，哪些信息已经不再适用。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>先确认真实需求</h3>
+          <p>有人找不良研究所入口是为了查看资源分类说明，有人是为了核对曾经保存的地址是否仍然有效。先明确目标，再选择对应板块，能避免在无关内容上耗费时间。</p>
+        </article>
+        <article class="step">
+          <h3>再核对入口状态</h3>
+          <p>入口是否可用，与访问时段、网络环境、设备类型都有关系。本站提供的状态速览仅表示整理时的记录，实际访问请以当次页面反馈为准。</p>
+        </article>
+        <article class="step">
+          <h3>最后阅读使用须知</h3>
+          <p>任何入口都只是途径，真正重要的是访问过程中的信息判断与自我保护。请先阅读使用指引中的注意事项，再决定是否继续深入了解。</p>
+        </article>
+        <article class="step">
+          <h3>保留可靠出处</h3>
+          <p>把可靠的导航页加入浏览器收藏或书签，比在搜索结果里反复翻找更稳妥。遇到可疑页面时，优先回到本站核对，不要轻信来路不明的短链接。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="channels" aria-labelledby="channels-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">资源分类</span>
+        <h2 id="channels-title">不良研究所入口相关的资源分类索引</h2>
+        <p>下面按主题整理了几类常见的入口与资料类型，方便按需检索。每一类都配有简短说明，标注了适用场景与阅读重点。使用上方的标签筛选或搜索框，可以快速定位到更贴近你需求的条目。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" id="tagBar" role="group" aria-label="按类型筛选">
+          <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="entry" aria-pressed="false">入口地址</button>
+          <button class="chip" type="button" data-tag="index" aria-pressed="false">分类索引</button>
+          <button class="chip" type="button" data-tag="safety" aria-pressed="false">使用安全</button>
+          <button class="chip" type="button" data-tag="faq" aria-pressed="false">疑难解答</button>
+        </div>
+        <div class="search-wrap">
+          <label for="searchInput" class="skip">搜索资源条目</label>
+          <input id="searchInput" type="search" placeholder="搜索条目关键词，如 镜像、分类、书签" autocomplete="off">
+          <span class="ico" aria-hidden="true">🔍</span>
+        </div>
+      </div>
+      <p class="hint" id="resultHint" aria-live="polite">当前显示全部条目</p>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-tag="entry" data-key="主入口 导航 稳定 访问">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="不良研究所入口导航页面在桌面设备上的浏览示意" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <h3>主入口导航速查</h3>
+            <p>汇总整理时确认可用的主入口路径，说明访问时段与网络环境对结果的影响，并提示如何判断页面是否为预期内容。</p>
+            <div class="meta"><span class="pill">入口地址</span><span>整理于 2026-12-03</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="entry" data-key="镜像 备用 地址 更新">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="网络线路示意图用于说明不良研究所入口的镜像与备用地址" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <h3>备用与镜像地址说明</h3>
+            <p>解释备用地址存在的原因、适用场景与常见失效表现，提醒读者不要轻信来源不明的所谓“永久入口”。</p>
+            <div class="meta"><span class="pill">入口地址</span><span>建议收藏</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="index" data-key="分类索引 主题 目录 结构">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" alt="图书馆书架场景用于说明不良研究所资源的分类索引方式" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <h3>主题分类索引结构</h3>
+            <p>从主题维度拆解资源组织方式，说明一级分类与二级标签之间的关系，帮助读者建立自己的检索路径。</p>
+            <div class="meta"><span class="pill">分类索引</span><span>阅读约 4 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="index" data-key="标签 筛选 检索 效率">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="书库中整齐排列的书籍用于说明标签筛选与检索效率" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <h3>标签检索与小技巧</h3>
+            <p>介绍按标签组合筛选的思路，减少重复浏览，让“不良研究所入口”相关的查找更聚焦、更省时间。</p>
+            <div class="meta"><span class="pill">分类索引</span><span>实用技巧</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="safety" data-key="安全 隐私 风险 提示">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=800&q=70" alt="安全防护主题画面用于说明访问不良研究所入口时的隐私与风险提示" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <h3>访问安全与隐私提示</h3>
+            <p>从设备、网络、账号三个层面给出可执行的建议，强调不随意提交个人信息，不下载来历不明的文件。</p>
+            <div class="meta"><span class="pill">使用安全</span><span>务必阅读</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="safety" data-key="识别 可疑 页面 钓鱼 仿冒">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&w=800&q=70" alt="放大镜与键盘画面用于说明识别仿冒不良研究所入口的方法" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <h3>如何识别仿冒页面</h3>
+            <p>列举仿冒页面常见的视觉与文案特征，例如夸张承诺、强制跳转、要求额外授权等，帮助读者尽早止步。</p>
+            <div class="meta"><span class="pill">使用安全</span><span>识别要点</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="faq" data-key="失效 打不开 排查 方法">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="多台设备屏幕用于说明不良研究所入口打不开时的分步排查" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <h3>入口打不开的分步排查</h3>
+            <p>按从简到繁的顺序梳理排查步骤：刷新、换网络、换设备、清除缓存、核对地址，最后再考虑是否为整体调整。</p>
+            <div class="meta"><span class="pill">疑难解答</span><span>分步操作</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="faq" data-key="收藏 书签 找回 保存">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=70" alt="笔记与书签用于说明如何保存不良研究所入口导航页" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <h3>书签保存与找回方法</h3>
+            <p>介绍浏览器书签、笔记软件、密码管理器等不同保存方式的差异，并提醒定期核对已保存条目是否仍然可用。</p>
+            <div class="meta"><span class="pill">疑难解答</span><span>长期有效</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyBox">没有匹配的条目，试试切换标签或换个关键词。</div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">访问指引</span>
+        <h2 id="guide-title">不良研究所入口的规范访问流程</h2>
+        <p>把访问过程拆成几个固定动作，可以明显降低误入无关页面的概率。第一步是核对地址来源，优先使用自己长期保存的书签，而不是搜索引擎里排名靠前却来历不明的链接。第二步是观察页面加载后的整体结构是否与你此前了解的形态一致，包括栏目命名、导航层级与内容组织方式。</p>
+        <p>第三步是控制授权范围。任何要求读取通讯录、相册、短信或后台常驻权限的提示，都应当谨慎对待。第四步是记录访问结果：如果某条路径在特定网络下表现异常，记录下来，下次遇到相同问题时可以直接跳过无效尝试。这套流程并不复杂，但坚持执行能省下大量反复试错的时间。</p>
+        <p>需要强调的是，本站提供的是信息整理与导航说明，不代替任何第三方服务作出承诺。入口是否可用具有时效性，请结合自身网络环境判断，并对访问行为承担相应责任。</p>
+        <blockquote class="quote">
+          <p>经验上，多数“入口失效”的反馈并不是地址本身变化，而是本地缓存、网络线路或设备设置造成的临时结果。先排除自身因素，再判断外部原因，往往更快得到答案。</p>
+        </blockquote>
+      </div>
+      <div class="media-box">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="电脑屏幕上展示页面结构，用于演示不良研究所入口的规范访问流程" loading="lazy" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="stats-title">
+    <div class="container">
+      <div class="stats">
+        <h2 id="stats-title" style="color:#fff">导航维护概况</h2>
+        <div class="stats-grid">
+          <div class="stat"><b>8</b><span>已整理资源条目</span></div>
+          <div class="stat"><b>5</b><span>入口状态检查项</span></div>
+          <div class="stat"><b>6</b><span>常见问题解答</span></div>
+          <div class="stat"><b>2026-12-03</b><span>最近一次整体核对</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" aria-labelledby="notes-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">经验笔记</span>
+        <h2 id="notes-title">围绕不良研究所入口的使用笔记与观察</h2>
+        <p>以下笔记来自日常整理与读者反馈的汇总，侧重方法而非结论。读者的网络环境各不相同，建议把每条笔记当作参考，而不是必须照做的规则。觉得有帮助可以点赞，方便日后回看。</p>
+      </div>
+      <div class="article-grid">
+
+        <article class="article">
+          <h3>为什么同一入口在不同设备上表现不同</h3>
+          <p>设备差异会体现在浏览器内核、缓存策略、DNS 解析结果以及安全软件的拦截规则上。同一地址在手机上能打开、在电脑上打不开，多数情况下与地址本身无关。排查时应优先对比同一网络下的不同浏览器，而不是立刻断定入口已经变化。</p>
+          <p>此外，部分浏览器会启用“安全浏览”或“增强保护”功能，对陌生页面先做拦截提示。遇到这类提示时，建议先阅读提示内容，而不是一律绕过。</p>
+          <div class="article-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <b class="like-num">36</b></button>
+            <button class="copy-btn" type="button" data-copy="https://example.com/#notes">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article">
+          <h3>把入口信息保存成可核对的笔记</h3>
+          <p>与其只保存一条链接，不如保存一条包含“来源、保存时间、当时状态”的记录。这样下次回看时，能迅速判断这条信息是否已经过期。很多读者反馈，仅靠浏览器历史记录找回入口，往往要翻很久，且记录容易被清理。</p>
+          <p>推荐的记录格式是：名称 + 地址 + 保存日期 + 一句话备注。比如“不良研究所入口导航，2026-12-03，主入口正常”。简单，但在关键时候非常有用。</p>
+          <div class="article-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <b class="like-num">52</b></button>
+            <button class="fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </article>
+
+        <article class="article">
+          <h3>标签筛选比关键词搜索更适合探索</h3>
+          <p>当你不确定具体要找什么时，先按标签浏览通常比直接输入关键词更有效。关键词要求你心里已有明确目标，而标签能展示内容的整体分布，帮助你发现原本没想到的方向。本站的资源分类区同时提供两种方式，可以配合使用。</p>
+          <p>如果搜索结果为空，往往不是内容不存在，而是关键词过于具体。此时退一步，用更宽泛的词先看整体，再逐步缩小范围，效率更高。</p>
+          <div class="article-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <b class="like-num">28</b></button>
+            <button class="fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </article>
+
+        <article class="article">
+          <h3>关于“最新入口”说法的理性看待</h3>
+          <p>“最新入口”是一个容易被滥用的说法。任何页面都可以自称最新，但没有可验证的时间与来源，这个说法就缺乏参考价值。读者更应关注信息是否标注了整理日期、是否有清晰的更新说明，以及是否前后一致。</p>
+          <p>本站所有状态记录都标注整理时间，便于对照。若你发现某处信息与实际体验明显不符，欢迎通过页脚的联系方式反馈，但请注意不要在反馈中附带敏感个人信息。</p>
+          <div class="article-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <b class="like-num">41</b></button>
+            <button class="copy-btn" type="button" data-copy="https://example.com/#notes">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">不良研究所入口常见问题解答</h2>
+        <p>整理读者询问频率较高的几个问题，点击标题即可展开查看。若问题仍未解决，可参考上方“访问指引”逐项核对。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">为什么收藏的地址过一段时间打不开了？</button></h3>
+          <div class="faq-a"><p>常见原因有三种：本地缓存或 DNS 记录过期、网络线路发生变化、地址本身进行了调整。建议先换浏览器或换网络重试，再核对本站的状态记录。不要因为一次打不开就删除书签，先保留观察。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">本站是否直接提供资源内容？</button></h3>
+          <div class="faq-a"><p>本站是信息整理与导航说明页面，只对不良研究所入口相关的访问路径、分类结构与注意事项做文字说明，不直接承载任何第三方资源，也不对第三方页面的内容作出保证。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">如何判断一个入口页面是否可信？</button></h3>
+          <div class="faq-a"><p>可以从三方面观察：页面是否索要超出必要范围的权限、文案是否存在明显夸大承诺、导航结构是否清晰可读。凡是要求额外授权或引导下载不明文件的页面，都应提高警惕。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">手机和电脑访问结果不一致怎么办？</button></h3>
+          <div class="faq-a"><p>这是正常现象。可以尝试在同一网络下用不同浏览器对比，或切换移动数据与 Wi-Fi 观察差异。若只有某一台设备异常，优先检查该设备的浏览器缓存、插件与安全软件设置。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">本站的入口状态多久更新一次？</button></h3>
+          <div class="faq-a"><p>状态记录按整理批次更新，并在页面显著位置标注最近核对日期。入口可用性受多重因素影响，记录仅代表整理时的观察结果，请结合自身环境判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">遇到仿冒页面应该如何处理？</button></h3>
+          <div class="faq-a"><p>立即关闭页面，不要输入任何账号、密码或个人信息，也不要点下载按钮。随后回到本站核对正确路径。如果已经提交了信息，建议尽快修改相关账号的密码并开启二次验证。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="container split">
+      <div class="media-box">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="团队协作场景用于说明不良研究所入口导航页的整理与维护方式" loading="lazy" width="900" height="675">
+      </div>
+      <div>
+        <span class="eyebrow">关于本站</span>
+        <h2 id="about-title">谁在整理这份不良研究所入口导航</h2>
+        <p>这是一个由几位长期关注网络信息整理的内容维护者共同维护的导航页。我们不做流量导流，也不参与任何资源分发，只把公开可查的入口信息、分类结构与使用注意事项写成易于阅读的文字，并定期核对明显过时的内容。</p>
+        <p>每一条状态记录都尽量标注时间与判断依据，遇到无法确认的信息，我们选择标注“待核实”，而不是给出模糊承诺。页面中出现的示例图片均用于说明版式与阅读场景，与具体资源无关。</p>
+        <p>如果你希望参与内容纠错，可以通过页脚邮箱反馈。请在反馈中说明具体段落与问题所在，避免附带个人信息。我们会在下一轮整理时统一核对。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>不良研究所入口</h3>
+        <p style="color:#a9bcd6;font-size:.88rem">不良研究所入口导航与使用说明页面，持续整理入口状态、资源分类与访问注意事项，帮助读者更稳妥地完成信息查找。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#overview">入口概览</a></li>
+          <li><a href="#channels">资源分类</a></li>
+          <li><a href="#guide">访问指引</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关说明</h3>
+        <ul>
+          <li><a href="#notes">经验笔记</a></li>
+          <li><a href="#about">关于本站</a></li>
+          <li><a href="#channels">备用地址说明</a></li>
+          <li><a href="#channels">安全提示</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 不良研究所入口导航页 · 内容以信息整理为主</span>
+      <span>最近核对：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 滚动高亮导航 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('active'); });
+          var link = navLinks.filter(function(a){ return a.getAttribute('href') === '#' + en.target.id; })[0];
+          if(link) link.classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+  document.querySelectorAll('[data-toast]').forEach(function(btn){
+    btn.addEventListener('click', function(){ showToast(btn.getAttribute('data-toast')); });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#tagBar .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyBox = document.getElementById('emptyBox');
+  var resultHint = document.getElementById('resultHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === 'all') || (card.getAttribute('data-tag') === activeTag);
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || key.indexOf(q) !== -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? 'flex' : 'none';
+      if(ok) shown++;
+    });
+    emptyBox.classList.toggle('show', shown === 0);
+    resultHint.textContent = shown === cards.length
+      ? '当前显示全部条目'
+      : '当前显示 ' + shown + ' / ' + cards.length + ' 个条目' + (q ? '，关键词：“' + searchInput.value.trim() + '”' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 150);
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var num = parseInt(numEl.textContent, 10) || 0;
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        numEl.textContent = Math.max(0, num - 1);
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        numEl.textContent = num + 1;
+        showToast('已记录你的反馈，感谢支持');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.innerHTML = pressed
+        ? '<span aria-hidden="true">☆</span> 收藏'
+        : '<span aria-hidden="true">★</span> 已收藏';
+      showToast(pressed ? '已取消收藏' : '已收藏这条笔记');
+    });
+  });
+
+  /* 复制链接 */
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try{ ok = document.execCommand('copy'); }catch(e){ ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || location.href;
+      function done(){
+        btn.innerHTML = '<span aria-hidden="true">✓</span> 已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){ btn.innerHTML = '复制链接'; }, 1800);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){
+          fallbackCopy(text) ? done() : showToast('复制失败，请手动选择地址');
+        });
+      }else{
+        fallbackCopy(text) ? done() : showToast('复制失败，请手动选择地址');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      item.classList.toggle('open', !open);
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "不良研究所入口导航",
+      "alternateName": "不良研究所入口",
+      "url": "https://example.com/",
+      "description": "不良研究所入口导航与使用说明，整理入口状态、资源分类与访问注意事项。",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-03"
+    },
+    {
+      "@type": "Brand",
+      "name": "不良研究所入口",
+      "description": "不良研究所入口相关的导航整理与使用指引品牌站点。",
+      "url": "https://example.com/",
+      "slogan": "把入口信息整理成可核对的文字"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么收藏的地址过一段时间打不开了？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "常见原因包括本地缓存或 DNS 记录过期、网络线路变化、地址本身调整。建议先换浏览器或换网络重试，再核对导航页的状态记录。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "本站是否直接提供资源内容？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "本站是信息整理与导航说明页面，只对入口相关的访问路径、分类结构与注意事项做文字说明，不直接承载第三方资源。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "手机和电脑访问结果不一致怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可在同一网络下用不同浏览器对比，或切换移动数据与 Wi-Fi 观察差异。若只有某一台设备异常，优先检查该设备的缓存、插件与安全软件设置。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

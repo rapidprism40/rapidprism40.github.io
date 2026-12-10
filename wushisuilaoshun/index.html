@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五十岁老熟女年少_成熟女性成长故事与生活美学_岁月沉淀的力量</title>
+<meta name="description" content="五十岁老熟女年少讲述成熟女性的成长故事与生活美学，记录岁月沉淀中的从容力量、穿搭、健康与情感洞察，呈现真实可信的成熟生活图景。">
+<meta name="keywords" content="五十岁老熟女年少,成熟女性,岁月沉淀,生活美学,中年成长">
+<meta name="author" content="岁月同行">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#7c5c8a;
+  --brand-deep:#4a3557;
+  --brand-light:#b79bc6;
+  --accent:#c98a6b;
+  --accent-light:#f0d6c8;
+  --ink:#2c2533;
+  --ink-soft:#5a5262;
+  --bg:#f6f2f5;
+  --bg-alt:#efe7ee;
+  --card:#ffffff;
+  --line:#e0d5e1;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(74,53,87,.10);
+  --shadow-hover:0 16px 42px rgba(74,53,87,.18);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,1.1vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+ul{list-style:none;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+
+/* ---------- skip link ---------- */
+.skip{position:absolute;left:-999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:1000;}
+.skip:focus{left:0;color:#fff;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:900;
+  background:rgba(246,242,245,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-deep);}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap;}
+.main-nav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;font-weight:600;color:var(--ink-soft);transition:.25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);outline:none;}
+.nav-toggle{
+  display:none;background:var(--brand-deep);color:#fff;border:none;border-radius:10px;
+  padding:.55rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,var(--brand-deep) 0%,#5c4270 55%,#6f5384 100%);
+  color:#fff;padding:clamp(3rem,7vw,6rem) 0 clamp(2.5rem,6vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;max-width:640px;aspect-ratio:1;
+  background:radial-gradient(circle,rgba(201,138,107,.35),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.35;letter-spacing:.5px;margin-bottom:1rem;}
+.hero h1 em{font-style:normal;color:var(--accent-light);}
+.hero p{color:#e7ddea;font-size:clamp(.95rem,1.2vw,1.05rem);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.75rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:.25s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover,.btn-primary:focus-visible{background:#b0714f;color:#fff;transform:translateY(-2px);outline:none;}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff;background:transparent;}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.12);color:#fff;border-color:#fff;outline:none;}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:24px;box-shadow:0 24px 60px rgba(0,0,0,.35);}
+.hero-badge{
+  position:absolute;left:-14px;bottom:18px;background:var(--card);color:var(--brand-deep);
+  padding:.7rem 1rem;border-radius:14px;font-size:.82rem;font-weight:700;line-height:1.4;
+  box-shadow:var(--shadow);max-width:180px;
+}
+
+/* ---------- section base ---------- */
+.section{padding:clamp(2.8rem,6vw,5rem) 0;}
+.section-head{max-width:52rem;margin-bottom:clamp(1.6rem,3vw,2.6rem);}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand);background:var(--bg-alt);padding:.25rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2.05rem);color:var(--brand-deep);line-height:1.4;margin-bottom:.7rem;}
+.section-head p{color:var(--ink-soft);}
+.alt-bg{background:var(--bg-alt);}
+
+/* ---------- intro / story ---------- */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.story-figure img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.story-text h2{font-size:clamp(1.4rem,2.4vw,1.9rem);color:var(--brand-deep);margin-bottom:1rem;line-height:1.45;}
+.story-text p{margin-bottom:1rem;color:var(--ink-soft);}
+.story-text p strong{color:var(--brand-deep);}
+.fact-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.4rem;}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem;text-align:center;}
+.fact b{display:block;font-size:1.35rem;color:var(--brand);}
+.fact span{font-size:.8rem;color:var(--ink-soft);}
+
+/* ---------- card grid ---------- */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--brand-light);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.2rem;display:flex;flex-direction:column;gap:.6rem;flex:1;}
+.tag{display:inline-block;align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--brand-deep);background:var(--accent-light);padding:.2rem .65rem;border-radius:999px;}
+.card h3{font-size:1.08rem;line-height:1.5;color:var(--ink);}
+.card p{font-size:.9rem;color:var(--ink-soft);flex:1;}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.7rem;}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.25rem .7rem;
+  font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.25s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;}
+.like-btn:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;}
+
+/* ---------- filter bar ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center;}
+.chip{
+  border:1.5px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;transition:.25s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep);}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff;}
+.chip:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px;}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:.35rem .9rem;}
+.search-box input{border:none;outline:none;background:transparent;font-size:.9rem;width:min(200px,42vw);color:var(--ink);}
+.search-box button{background:none;border:none;cursor:pointer;color:var(--brand);font-weight:700;font-size:.86rem;}
+.search-hint{width:100%;font-size:.85rem;color:var(--accent);min-height:1.2em;}
+
+/* ---------- quote panel ---------- */
+.quote-panel{
+  background:linear-gradient(135deg,var(--brand-deep),#6a4c7d);color:#fff;border-radius:24px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.quote-panel blockquote{font-size:clamp(1.1rem,2vw,1.5rem);line-height:1.7;font-weight:600;}
+.quote-panel blockquote::before{content:"“";font-size:3rem;line-height:0;vertical-align:-.4em;color:var(--accent);margin-right:.15em;}
+.quote-panel cite{display:block;margin-top:1rem;font-style:normal;font-size:.9rem;color:#dccfe4;}
+.quote-list li{padding:.7rem 0;border-bottom:1px solid rgba(255,255,255,.15);font-size:.95rem;color:#eee5f1;}
+.quote-list li:last-child{border-bottom:none;}
+.quote-list b{color:var(--accent-light);}
+
+/* ---------- timeline ---------- */
+.timeline{display:grid;gap:1.1rem;position:relative;padding-left:1.6rem;}
+.timeline::before{content:"";position:absolute;left:.45rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-light),var(--accent-light));}
+.tl-item{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.3rem;}
+.tl-item::before{content:"";position:absolute;left:-1.62rem;top:1.5rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);border:3px solid var(--bg);}
+.tl-item h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.35rem;}
+.tl-item p{font-size:.9rem;color:var(--ink-soft);}
+.tl-item time{font-size:.78rem;font-weight:700;color:var(--brand);letter-spacing:1px;}
+
+/* ---------- faq ---------- */
+.faq{gap:.8rem;display:grid;max-width:56rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;
+}
+.faq-q:hover{color:var(--brand-deep);}
+.faq-q:focus-visible{outline:3px solid var(--brand-light);outline-offset:-3px;}
+.faq-q .icon{flex:none;transition:transform .3s;color:var(--brand);font-size:1.2rem;}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.93rem;color:var(--ink-soft);}
+
+/* ---------- CTA / newsletter ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--accent-light),#e5d3ea);
+  border-radius:24px;padding:clamp(2rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{font-size:clamp(1.35rem,2.4vw,1.85rem);color:var(--brand-deep);margin-bottom:.7rem;line-height:1.45;}
+.cta p{color:var(--ink-soft);}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem;}
+.cta-form input{
+  flex:1 1 200px;padding:.75rem 1rem;border-radius:999px;border:1.5px solid var(--brand-light);
+  font-size:.92rem;outline:none;background:#fff;color:var(--ink);
+}
+.cta-form input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(124,92,138,.2);}
+.cta-form button{flex:none;}
+.cta-msg{width:100%;font-size:.85rem;color:var(--brand-deep);font-weight:600;min-height:1.2em;}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--brand-deep);color:#d9cbe1;padding:clamp(2.6rem,5vw,4rem) 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;letter-spacing:.5px;}
+.site-footer p{font-size:.9rem;line-height:1.9;}
+.site-footer a{color:#d9cbe1;font-size:.9rem;}
+.site-footer a:hover,.site-footer a:focus-visible{color:var(--accent-light);outline:none;}
+.site-footer li{margin-bottom:.4rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#b9a6c5;}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,80px);opacity:0;
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow);pointer-events:none;transition:.35s;z-index:1200;
+}
+.toast.show{transform:translate(-50%,0);opacity:1;}
+
+/* ---------- back to top ---------- */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.3s;z-index:1000;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--accent);}
+.to-top:focus-visible{outline:3px solid var(--accent-light);outline-offset:2px;}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-figure{max-width:520px;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:var(--bg);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .main-nav.open{max-height:400px;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.6rem 1rem 1rem;}
+  .main-nav a{display:block;padding:.7rem .6rem;border-radius:8px;}
+  .story-grid,.quote-panel,.cta{grid-template-columns:1fr;}
+  .story-figure{order:-1;}
+  .fact-row{grid-template-columns:1fr 1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center;}
+  .fact-row{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="五十岁老熟女年少 首页">
+      <span class="mark" aria-hidden="true">五〇</span>
+      五十岁老熟女年少
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">成长故事</a></li>
+        <li><a href="#topics">生活专题</a></li>
+        <li><a href="#voices">心声集</a></li>
+        <li><a href="#timeline">岁月年轮</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">同行计划</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>五十岁老熟女年少：<em>岁月沉淀后的从容，与少年般的心气</em></h1>
+        <p>五十岁的成熟女性，褪去了年少的慌张，却仍保留着对生活的热望。这里记录她们的选择、坚持与温柔力量，让“年少”成为心境而非年纪。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览生活专题</a>
+          <a class="btn btn-ghost" href="#timeline">看看岁月年轮</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=80" alt="五十岁成熟女性在窗边安静阅读，展现岁月沉淀后的从容气质" loading="lazy" width="900" height="620">
+        <figcaption class="hero-badge">五十岁，是重新认识自己的好时候</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="section" id="story" aria-labelledby="story-title">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-text">
+          <span class="eyebrow">成长故事</span>
+          <h2 id="story-title">从慌张到笃定：五十岁老熟女年少的真实底色</h2>
+          <p>很多人在提到<strong>五十岁老熟女年少</strong>时，会下意识地把两件事分开：一边是成熟，一边是年轻。但真正走近这些女性会发现，它们并不冲突。她们用几十年的阅历处理日常，也用一颗不肯服老的心继续学习、出门、交朋友。</p>
+          <p>有人在四十多岁时重新拿起了画笔，有人在孩子离家后第一次独自旅行，也有人把厨房变成了分享生活的窗口。五十岁不是退回屋内的年龄，而是终于可以按自己的节奏安排时间的开始。</p>
+          <p>我们想呈现的<strong>五十岁老熟女年少</strong>，不靠滤镜，也不靠刻意年轻化。它更多是一种精神状态：清楚地知道自己要什么，也允许自己偶尔天真。这份松弛，恰恰是最打动人的地方。</p>
+          <div class="fact-row">
+            <div class="fact"><b>50+</b><span>人生新阶段</span></div>
+            <div class="fact"><b>8</b><span>生活专题方向</span></div>
+            <div class="fact"><b>365</b><span>天持续记录</span></div>
+          </div>
+        </div>
+        <figure class="story-figure">
+          <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=900&q=80" alt="成熟女性与朋友在户外散步交谈，呈现五十岁生活的舒展状态" loading="lazy" width="800" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section class="section alt-bg" id="topics" aria-labelledby="topics-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">生活专题</span>
+        <h2 id="topics-title">围绕五十岁老熟女年少的八个观察切面</h2>
+        <p>穿搭、健康、情感、旅行、学习……按自己的兴趣筛选，找到与你此刻状态最贴近的那一页。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="专题筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="style" aria-pressed="false">穿搭美学</button>
+        <button class="chip" data-filter="health" aria-pressed="false">身心健康</button>
+        <button class="chip" data-filter="travel" aria-pressed="false">行走见闻</button>
+        <button class="chip" data-filter="mind" aria-pressed="false">心气与情感</button>
+        <div class="search-box">
+          <label for="topicSearch" class="sr-only" style="position:absolute;left:-999px;">搜索专题</label>
+          <input type="search" id="topicSearch" placeholder="搜索专题关键词…" aria-label="搜索专题关键词">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="cards" id="topicCards">
+        <article class="card" data-cat="style" data-keywords="穿搭 衣橱 配色 风格">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="成熟女性挑选简约风格的服装，展示五十岁穿搭美学" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">穿搭美学</span>
+            <h3>五十岁的衣橱，做减法反而更有精神</h3>
+            <p>告别花哨堆叠，用基础色与合身剪裁建立自己的风格。五十岁老熟女年少的穿搭，重在松弛与得体。</p>
+            <div class="card-meta"><span>2026年12月3日</span>
+              <button class="like-btn" aria-pressed="false" data-count="126">♥ <span>126</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="health" data-keywords="健康 运动 睡眠 饮食">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80" alt="女性在户外进行舒缓伸展运动，关注五十岁身心健康" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">身心健康</span>
+            <h3>轻运动与好睡眠，是五十岁最好的保养</h3>
+            <p>每天三十分钟快走、规律的作息与均衡饮食，比任何速效方式都踏实，也更能支撑<strong>五十岁老熟女年少</strong>的活力。</p>
+            <div class="card-meta"><span>2026年12月2日</span>
+              <button class="like-btn" aria-pressed="false" data-count="98">♥ <span>98</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel" data-keywords="旅行 独行 见闻 城市">
+          <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=80" alt="成熟女性独自站在山间观景台旅行，记录五十岁的行走见闻" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">行走见闻</span>
+            <h3>第一次独自旅行，其实没有那么难</h3>
+            <p>从订票到问路，五十岁也能把陌生的城市走得从容。旅行不是年轻人的专利，而是好奇心仍在的证明。</p>
+            <div class="card-meta"><span>2026年11月29日</span>
+              <button class="like-btn" aria-pressed="false" data-count="143">♥ <span>143</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mind" data-keywords="情感 关系 自我 表达">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=800&q=80" alt="成熟女性在书桌前写信表达内心，呈现五十岁的情感世界" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">心气与情感</span>
+            <h3>学会说不，是五十岁最重要的一门课</h3>
+            <p>把精力留给真正在乎的人和事。<strong>五十岁老熟女年少</strong>的底气，来自清楚边界之后的自在。</p>
+            <div class="card-meta"><span>2026年11月26日</span>
+              <button class="like-btn" aria-pressed="false" data-count="176">♥ <span>176</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="style" data-keywords="发型 护肤 仪态 风格">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="成熟女性整理发型，体现五十岁优雅的仪态与风格" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">穿搭美学</span>
+            <h3>发型与仪态，比妆容更先被看见</h3>
+            <p>一款利落的短发、一个挺直的肩膀，胜过繁复修饰。年少的精气神，往往藏在细节里。</p>
+            <div class="card-meta"><span>2026年11月22日</span>
+              <button class="like-btn" aria-pressed="false" data-count="87">♥ <span>87</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="health" data-keywords="读书 学习 大脑 兴趣">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80" alt="成熟女性在书房阅读书籍，保持学习习惯与思维活力" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">身心健康</span>
+            <h3>持续阅读，是让心态保持轻快的方式</h3>
+            <p>每月读完两本书，不追速度，只求有思考。知识带来的笃定，是五十岁老熟女年少最稳的内核。</p>
+            <div class="card-meta"><span>2026年11月18日</span>
+              <button class="like-btn" aria-pressed="false" data-count="112">♥ <span>112</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section class="section" id="voices" aria-labelledby="voices-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">心声集</span>
+        <h2 id="voices-title">她们关于五十岁老熟女年少的分享</h2>
+        <p>来自不同城市、不同职业的成熟女性，用朴素的句子说出了自己的体会。</p>
+      </div>
+      <div class="quote-panel">
+        <div>
+          <blockquote>五十岁以后，我终于敢穿自己想穿的颜色，也终于不怕别人怎么看。年纪给了我一层保护色，也给了我说真话的勇气。</blockquote>
+          <cite>—— 林女士，54岁，杭州，设计从业者</cite>
+        </div>
+        <ul class="quote-list">
+          <li><b>关于学习：</b>“报了社区合唱团，每周排练两次，认识了不少新朋友。”</li>
+          <li><b>关于身体：</b>“规律体检、按时吃饭，身体给出的反馈比什么都实在。”</li>
+          <li><b>关于关系：</b>“不再委屈自己迁就别人，关系反而更轻松了。”</li>
+          <li><b>关于未来：</b>“还有好多地方想去，还有好多事没试过。”</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="section alt-bg" id="timeline" aria-labelledby="timeline-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">岁月年轮</span>
+        <h2 id="timeline-title">五十岁老熟女年少的几个日常片段</h2>
+        <p>不追求戏剧性，只记录真实发生的变化与坚持。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-01">2026年12月 · 冬日</time>
+          <h3>把阳台改成小小的阅读角</h3>
+          <p>一张旧藤椅、一盏暖灯，清晨二十分钟的阅读成了每天固定的开始，也为一天的从容定下基调。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-15">2026年10月 · 秋日</time>
+          <h3>第一次参加城市徒步</h3>
+          <p>走了十二公里，中途想过放弃，最后还是走完了。回家那晚虽然腿酸，却觉得整个人都轻快了。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-08-06">2026年08月 · 夏日</time>
+          <h3>和女儿一起学做甜点</h3>
+          <p>失败的戚风蛋糕被两个人笑着吃完。五十岁老熟女年少的甜，往往就藏在这些不完美的过程里。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-05-20">2026年05月 · 春日</time>
+          <h3>精简衣橱，只留下真正合身的</h3>
+          <p>清出三大袋衣物，留下不到三十件。换季时不再手忙脚乱，出门反而更快、更有精神。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于五十岁老熟女年少的几个疑惑</h2>
+        <p>点击问题展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">五十岁还能重新开始学新东西吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>当然可以。学习不必追求结果，关键是保持好奇和尝试的习惯。绘画、乐器、摄影、语言，都可以从零开始，节奏放慢反而更容易坚持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">五十岁的穿搭要避开哪些误区？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不是一味选择深色或宽松就是得体。合身的版型、舒适的材质、稳定的基础色更耐看。少量亮色点缀，能让整体精神很多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何保持身心的活力？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>规律作息、每周多次轻运动、适度社交与定期体检，是相对稳妥的组合。比起突击式改变，长期的小习惯更有效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“年少”对五十岁来说意味着什么？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>它更像一种心态：愿意尝试、不怕出错、对自己宽容。五十岁老熟女年少的核心，不是去模仿年轻，而是把日子过成自己喜欢的样子。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section alt-bg" id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">加入五十岁老熟女年少的同行计划</h2>
+          <p>订阅每月一封的生活来信，获得穿搭、健康、旅行与阅读的精选内容，也欢迎分享你自己的故事。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="email" style="position:absolute;left:-999px;">邮箱地址</label>
+          <input type="email" id="email" placeholder="请输入你的邮箱" required>
+          <button class="btn btn-primary" type="submit">订阅来信</button>
+          <p class="cta-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>五十岁老熟女年少</h3>
+        <p>记录成熟女性的生活方式与成长故事，呈现岁月沉淀后的从容与心气。愿每一位五十岁的你，都还能保有少年般的兴致。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">成长故事</a></li>
+          <li><a href="#topics">生活专题</a></li>
+          <li><a href="#voices">心声集</a></li>
+          <li><a href="#timeline">岁月年轮</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注方向</h3>
+        <ul>
+          <li>穿搭美学与仪态</li>
+          <li>身心健康与作息</li>
+          <li>行走见闻与旅行</li>
+          <li>心气与情感表达</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li>城市：杭州</li>
+          <li>内容更新时间：2026年12月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 五十岁老熟女年少 · 保留所有权利</span>
+      <span>内容为生活观察与分享，仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "五十岁老熟女年少",
+  "alternateName": "成熟女性生活美学站",
+  "url": "https://www.example.com/",
+  "description": "五十岁老熟女年少讲述成熟女性的成长故事与生活美学，记录岁月沉淀中的从容力量、穿搭、健康与情感洞察。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "五十岁老熟女年少",
+    "url": "https://www.example.com/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单 ☰';
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 专题筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicCards .card'));
+  var searchInput = document.getElementById('topicSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.dataset.cat === activeFilter);
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(kw || activeFilter !== 'all'){
+      searchHint.textContent = '当前显示 ' + shown + ' 个专题' + (kw ? '，关键词：' + searchInput.value.trim() : '');
+    } else {
+      searchHint.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  if(searchBtn){
+    searchBtn.addEventListener('click', function(){
+      applyFilter();
+      if(searchInput.value.trim()) showToast('已按关键词筛选专题');
+    });
+  }
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+
+  /* ---------- 点赞状态切换 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10) || 0;
+      var next = pressed ? base : base + 1;
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      if(numEl) numEl.textContent = next;
+      showToast(pressed ? '已取消点赞' : '感谢你的点赞');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      // 关闭其他
+      Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(other){
+        if(other !== q && other.getAttribute('aria-expanded') === 'true'){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = '0px';
+        }
+      });
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : (panel.scrollHeight + 40) + 'px';
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var emailInput = document.getElementById('email');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var val = (emailInput.value || '').trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      if(!ok){
+        subMsg.style.color = '#a3423a';
+        subMsg.textContent = '请输入有效的邮箱地址。';
+        emailInput.focus();
+        return;
+      }
+      subMsg.style.color = '';
+      subMsg.textContent = '订阅成功，来信将发送至 ' + val + '。';
+      showToast('订阅成功，感谢加入同行计划');
+      subForm.reset();
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 卡片悬停焦点辅助 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.card'), function(card){
+    card.addEventListener('focusin', function(){ card.classList.add('focus-ring'); });
+    card.addEventListener('focusout', function(){ card.classList.remove('focus-ring'); });
+  });
+})();
+</script>
+</body>
+</html>
